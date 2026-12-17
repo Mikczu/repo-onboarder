@@ -1,0 +1,16 @@
+# Environment variables
+.env
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Generated onboarding output
+ONBOARDING.md
