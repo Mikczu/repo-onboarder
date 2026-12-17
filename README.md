@@ -85,7 +85,7 @@ repo-onboarder/
 
    ```env
    LEHMUS_API_KEY=your_api_key_here
-   LEHMUS_API_BASE=https://api.lehmus-ai.oulu.fi/v1
+   LEHMUS_API_BASE=https://your_api_url_here
 
    LEHMUS_MODEL_MAPPER=your_mapper_model_id_here
    LEHMUS_MODEL_ANALYZER=your_analyzer_model_id_here
